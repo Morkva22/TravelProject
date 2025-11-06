@@ -1,0 +1,29 @@
+.breadcrumbs {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+}
+
+.link {
+    color: #F98C85;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.link:hover {
+    color: #c2185b;
+}
+
+.separator {
+    color: #999;
+    font-size: 20px;
+    user-select: none;
+}
+
+.current {
+    color: #1a1a1a;
+    font-weight: 500;
+}

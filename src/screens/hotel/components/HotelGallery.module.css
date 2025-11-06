@@ -1,0 +1,170 @@
+.gallery {
+    position: relative;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 8px;
+    margin: 32px 0;
+    border-radius: 16px;
+    overflow: hidden;
+    height: 500px;
+}
+
+.main {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    height: 100%;
+    overflow: hidden;
+}
+
+.mainImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.2s;
+    cursor: pointer;
+}
+
+.thumbs {
+    display: contents;
+}
+
+.thumb {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-fit: cover;
+    transition: transform 0.2s;
+    cursor: pointer;
+}
+
+
+.viewAllBtn {
+    position: absolute;
+    bottom: 16px;
+    right: 16px;
+    background: #9FDBB7;
+    color: black;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    backdrop-filter: blur(4px);
+    z-index: 2;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.viewAllBtn:hover {
+    background: #87BD9C;
+}
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+.modalContent {
+    position: relative;
+    max-width: 90vw;
+    max-height: 90vh;
+}
+
+.modalImg {
+    max-width: 100%;
+    max-height: 80vh;
+    object-fit: contain;
+    border-radius: 12px;
+}
+
+.closeBtn {
+    position: absolute;
+    top: -40px;
+    right: 0;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 32px;
+    cursor: pointer;
+}
+
+.closeBtn:hover {
+    opacity: 0.7;
+}
+
+.navBtn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 10;
+    transition: background 0.2s;
+}
+
+.navBtn:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.navBtn:first-of-type {
+    left: 20px;
+}
+
+.navBtn:last-of-type {
+    right: 20px;
+}
+
+.counter {
+    position: absolute;
+    bottom: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .gallery {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        height: auto;
+    }
+
+    .main {
+        grid-column: 1;
+        grid-row: auto;
+        height: 300px;
+    }
+
+    .thumbs {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+        height: 150px;
+    }
+
+    .thumb {
+        min-height: 0;
+    }
+
+    .viewAllBtn {
+        position: static;
+        margin: 16px auto 0;
+        display: block;
+    }
+}
