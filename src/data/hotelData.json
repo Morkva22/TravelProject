@@ -1,18 +1,63 @@
 {
   "name": "CVK Park Bosphorus Hotel Istanbul",
-  "starRating": 5,
   "rating": 4.2,
   "reviewsCount": 371,
   "address": "Gümüssuyu Mah. Inönü Cad. No:8, Istanbul 34437",
   "priceFrom": 240,
+  "coordinates": {
+    "lat": 41.0391,
+    "lng": 28.9878
+  },
+  "area": "Taksim, Istanbul",
+  "nearbyPlaces": [
+    {
+      "name": "Taksim Square",
+      "distance": "0.5 km",
+      "type": "landmark"
+    },
+    {
+      "name": "Dolmabahçe Palace",
+      "distance": "1.2 km",
+      "type": "landmark"
+    },
+    {
+      "name": "Bosphorus",
+      "distance": "0.8 km",
+      "type": "waterfront"
+    }
+  ],
   "gallery": [
-    "main.jpg",
-    "room1.jpg",
-    "pool.jpg",
-    "room2.jpg",
-    "lobby.jpg",
-    "room3.jpg",
-    "room4.jpg",
-    "patio.jpg"
+    "main.jpg", "room1.jpg", "pool.jpg", "room2.jpg", "lobby.jpg", "room3.jpg", "room4.jpg", "patio.jpg"
+  ],
+  "overview": {
+    "text": "Located in Taksim Gmsuyu, the heart of Istanbul, the CVK Park Bosphorus Hotel Istanbul has risen from the ashes of the historic Park Hotel, which also served as Foreign Affairs Palace 120 years ago and is hosting its guests by assuming this hospitality mission. With its 452 luxurious rooms and suites, 8500 m2 SPA and fitness area, 18 meeting rooms including 4 dividable ones and 3 terraces with Bosphorus view, Istanbul's largest terrace with Bosphorus view (4500 m2) and latest technology infrastructure, CVK Park Bosphorus Hotel Istanbul is destined to be the popular attraction point of the city. Room and suite categories at various sizes with city and Bosphorus view, as well as 68 separate luxury suites, are offered to its special guests as a wide variety of selection.",
+    "highlights": [
+      "Near park",
+      "Near nightlife",
+      "Near theater",
+      "Clean Hotel"
+    ]
+  },
+  "rooms": [
+    {
+      "name": "Superior room - 1 double bed or 2 twin beds",
+      "price": 240,
+      "image": "room1.jpg"
+    },
+    {
+      "name": "Superior room - City view  - 1 double bed or 2 twin beds",
+      "price": 280,
+      "image": "room2.jpg"
+    },
+    {
+      "name": "Superior room - City view - 1 double bed or 2 twin beds",
+      "price": 320,
+      "image": "room3.jpg"
+    },
+    {
+      "name": "Superior room - City view - 1 double bed or 2 twin beds",
+      "price": 350,
+      "image": "room4.jpg"
+    }
   ]
 }
