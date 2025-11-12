@@ -45,7 +45,6 @@ const amenitiesData = [
     { id: 7, name: 'Bar/Lounge', icon: Wine },
     { id: 8, name: 'Free Wi-Fi', icon: Wifi },
     { id: 9, name: 'Tea/coffee machine', icon: Coffee },
-    // Додаткові зручності
     { id: 10, name: 'Airport transfer', icon: Plane, hidden: true },
     { id: 11, name: 'Family rooms', icon: Users, hidden: true },
     { id: 12, name: 'Non-smoking rooms', icon: Cigarette, hidden: true },

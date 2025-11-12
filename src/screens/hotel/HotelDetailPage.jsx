@@ -6,7 +6,8 @@ import {
     HotelOverview,
     HotelAmenities,
     AvailableRooms,
-    HotelMap
+    HotelMap,
+    HotelReviews
 } from './components';
 
 import styles from './HotelDetailPage.module.css';
@@ -32,7 +33,12 @@ export default function HotelDetailPage() {
                 <HotelOverview overview={hotel.overview} />
                 <AvailableRooms rooms={hotel.rooms} />
                 <HotelMap hotelData={hotel} />
-                <HotelAmenities />
+                <HotelAmenities amenities={hotel.amenities} />
+                <HotelReviews
+                    reviews={hotel.reviews}
+                    overallRating={hotel.rating}
+                    reviewsCount={hotel.reviewsCount}
+                />
             </main>
 
             <div className={styles.footerPlaceholder}>[NEWSLETTER + FOOTER]</div>

@@ -11,8 +11,9 @@ import styles from './ReviewModal.module.css';
  * @param {function} onClose - функція закриття модального вікна
  * @param {string} type - тип модального вікна: 'review' або 'report'
  * @param {string} reviewId - ID відгуку (для репорту)
+ * @param {function} onSuccess - функція для показу повідомлення про успіх
  */
-export default function ReviewModal({ isOpen, onClose, type = 'review', reviewId = null }) {
+export default function ReviewModal({ isOpen, onClose, type = 'review', reviewId = null, onSuccess }) {
     const [formData, setFormData] = useState({
         rating: 5,
         name: '',
@@ -29,8 +30,10 @@ export default function ReviewModal({ isOpen, onClose, type = 'review', reviewId
 
         if (type === 'review') {
             console.log('Submitting review:', formData);
-       } else {
+            onSuccess('Your review has been submitted successfully!');
+        } else {
             console.log('Submitting report:', { reviewId, reason: formData.reportReason, comment: formData.comment });
+            onSuccess('Report submitted. Thank you for helping us maintain quality.');
         }
 
         onClose();

@@ -59,5 +59,49 @@
       "price": 350,
       "image": "room4.jpg"
     }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "name": "Ayşe Yılmaz",
+      "date": "2025-10-15",
+      "rating": 5,
+      "text": "Amazing hotel with stunning Bosphorus views! The staff was incredibly friendly and helpful. The room was spacious and clean. The breakfast buffet had excellent variety. Would definitely recommend to anyone visiting Istanbul."
+    },
+    {
+      "id": 2,
+      "name": "James Miller",
+      "date": "2025-10-10",
+      "rating": 4,
+      "text": "Great location in Taksim, walking distance to everything. The spa facilities are impressive. Only minor issue was the Wi-Fi speed in some areas, but overall a wonderful stay. The rooftop terrace is breathtaking!"
+    },
+    {
+      "id": 3,
+      "name": "Maria Santos",
+      "date": "2025-10-05",
+      "rating": 5,
+      "text": "Exceptional service and attention to detail. The pool area was stunning and well-maintained. The rooms are modern and comfortable. This is now my go-to hotel when I visit Istanbul. Highly recommended!"
+    },
+    {
+      "id": 4,
+      "name": "Mohammed Al-Rashid",
+      "date": "2025-09-28",
+      "rating": 4,
+      "text": "Comfortable beds and excellent amenities. The location near Taksim Square is perfect for exploring the city. The spa was a highlight of our stay. Would have given 5 stars if the check-in process was faster."
+    },
+    {
+      "id": 5,
+      "name": "Sophie Dubois",
+      "date": "2025-09-20",
+      "rating": 5,
+      "text": "Absolutely loved our stay here! The historical significance of the building adds character. The views from our room were spectacular. Staff went above and beyond to make our anniversary special. Will definitely return!"
+    },
+    {
+      "id": 6,
+      "name": "Chen Wei",
+      "date": "2025-09-15",
+      "rating": 4,
+      "text": "Very good hotel with modern facilities. The fitness center is well-equipped. Breakfast options were diverse and delicious. The only downside was some noise from the street, but earplugs solved that issue."
+    }
   ]
 }
