@@ -53,6 +53,7 @@ export default function ReviewModal({ isOpen, onClose, type = 'review', reviewId
         }
     };
 
+
     return (
         <div className={styles.overlay} onClick={handleOverlayClick}>
             <div className={styles.modal}>
